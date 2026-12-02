@@ -49,6 +49,13 @@ section usage (opens, % of all device views, % of views of devices that have the
 never/rarely viewed devices, sections and pages (from the catalog, so zero-view items show), and
 unmatched paths (recorded but not in the catalog: slug bugs, renamed models, pre-change raw URLs).
 
+## Hosting (Cloudflare Pages + Access)
+
+The repo can be served as-is by Cloudflare Pages (no build step; output directory = repo root).
+`_redirects` sends `/` to `/dashboard/`, and `_headers` marks every page `noindex`. Cloudflare
+Access must protect both the production host and preview deployments, so only you can open it.
+Each daily data commit redeploys automatically.
+
 ## Data and privacy
 
 - The API key is read only from `GOATCOUNTER_API_KEY` (the Actions secret, or your shell
