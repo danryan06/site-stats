@@ -14,7 +14,7 @@
 //   4), and a 429 waits for the X-Rate-Limit-Reset the server reports.
 import path from 'node:path';
 import fs from 'node:fs';
-import { DATA_DIR, SITES, readJson, writeJson } from './lib.mjs';
+import { DATA_DIR, SITES, normalizePath, readJson, writeJson } from './lib.mjs';
 
 const MIN_GAP_MS = 500;
 const PATH_BATCH = 100; // /stats/hits returns at most 100 paths per request
@@ -95,7 +95,8 @@ export async function fetchRange(get, site, paths, start, end) {
         group: 'day'
       });
       for (const hit of res.hits || []) {
-        const entry = (out[hit.path] = out[hit.path] || { e: !!hit.event, t: hit.title || '', d: {} });
+        const key = normalizePath(hit.path);
+        const entry = (out[key] = out[key] || { e: !!hit.event, t: hit.title || '', d: {} });
         for (const stat of hit.stats || []) {
           if (stat.daily > 0) entry.d[stat.day] = (entry.d[stat.day] || 0) + stat.daily;
         }
@@ -108,9 +109,12 @@ export async function fetchRange(get, site, paths, start, end) {
 // Replace every day in [fromDay, toDay] with the fresh numbers; keep older days.
 export function merge(stored, fresh, fromDay, toDay) {
   const paths = {};
-  for (const [p, entry] of Object.entries(stored.paths || {})) {
+  for (const [raw, entry] of Object.entries(stored.paths || {})) {
+    const p = normalizePath(raw); // older files saved "/ap/page/..." keys
     const d = Object.fromEntries(Object.entries(entry.d).filter(([k]) => k < fromDay || k > toDay));
-    paths[p] = { ...entry, d };
+    const prev = paths[p];
+    if (prev) for (const [k, n] of Object.entries(d)) prev.d[k] = (prev.d[k] || 0) + n;
+    else paths[p] = { ...entry, d };
   }
   for (const [p, entry] of Object.entries(fresh)) {
     const old = paths[p] || { e: entry.e, t: entry.t, d: {} };

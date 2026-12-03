@@ -23,6 +23,14 @@ export function slug(...parts) {
     .replace(/(^-|-$)/g, '');
 }
 
+// GoatCounter stores page views with a leading "/" (hit.go cleanPath: "/" + path)
+// and strips it from events, so "ap/page/table" comes back as "/ap/page/table".
+// Map our clean page paths back; raw legacy URLs ("/", "/index.html") are untouched.
+const CLEAN_PAGE = new RegExp(`^/(${SITES.map(s => s.key).join('|')})/`);
+export function normalizePath(path) {
+  return CLEAN_PAGE.test(path) ? path.slice(1) : path;
+}
+
 export function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }

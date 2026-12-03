@@ -18,6 +18,10 @@ const pct = (a, b) => (b ? `${(100 * a / b).toFixed(a && a / b < 0.1 ? 1 : 0)}%`
 const state = { range: '30', meta: null, catalog: null, stats: {}, index: null, showAllRare: false, showAllUnmatched: false };
 try { state.range = localStorage.getItem('stats-range') || '30'; } catch (_) { /* private mode */ }
 
+// GoatCounter prefixes page-view paths with "/"; same rule as scripts/lib.mjs normalizePath().
+const CLEAN_PAGE = /^\/(ap|antenna|switch)\//;
+const normalizePath = p => (CLEAN_PAGE.test(p) ? p.slice(1) : p);
+
 // ---------- DOM helpers ----------
 function h(tag, props, ...children) {
   const el = document.createElement(tag);
@@ -98,7 +102,8 @@ function summarise(siteKey, days) {
     daily: Object.fromEntries(days.map(d => [d, 0])),
     pageViews: 0, deviceViews: new Map(), sectionOpens: new Map(), pageCounts: new Map(), unmatched: []
   };
-  for (const [path, entry] of Object.entries(stats.paths || {})) {
+  for (const [rawPath, entry] of Object.entries(stats.paths || {})) {
+    const path = normalizePath(rawPath);
     let total = 0;
     for (const [day, n] of Object.entries(entry.d)) {
       if (day < first || day > last) continue;
@@ -107,9 +112,10 @@ function summarise(siteKey, days) {
     }
     if (!total) continue;
     if (!entry.e) out.pageViews += total;
-    if (pages.has(path)) out.pageCounts.set(path, total);
-    else if (entry.e && devices.has(path) && devices.get(path).site === siteKey) out.deviceViews.set(path, total);
-    else if (entry.e && sections.has(path) && sections.get(path).device.site === siteKey) out.sectionOpens.set(path, total);
+    const add = (map, n) => map.set(path, (map.get(path) || 0) + n);
+    if (pages.has(path)) add(out.pageCounts, total);
+    else if (entry.e && devices.has(path) && devices.get(path).site === siteKey) add(out.deviceViews, total);
+    else if (entry.e && sections.has(path) && sections.get(path).device.site === siteKey) add(out.sectionOpens, total);
     else out.unmatched.push({ path, event: !!entry.e, title: entry.t || '', views: total, kind: classify(siteKey, path, entry) });
   }
   return out;
