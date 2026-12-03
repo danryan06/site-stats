@@ -103,3 +103,20 @@ test('merge replaces the refetched days and keeps older ones', () => {
   assert.equal(out.first_day, '2026-11-01');
   assert.equal(out.last_day, '2026-12-02');
 });
+
+test('page views come back from GoatCounter as "/ap/page/..." and are stored without the slash', async () => {
+  const { normalizePath } = await import('../scripts/lib.mjs');
+  assert.equal(normalizePath('/ap/page/table'), 'ap/page/table');
+  assert.equal(normalizePath('/switch/page/closet-sizer'), 'switch/page/closet-sizer');
+  assert.equal(normalizePath('ap/cisco-cw9171i'), 'ap/cisco-cw9171i', 'events are already clean');
+  assert.equal(normalizePath('/'), '/', 'legacy root stays legacy');
+  assert.equal(normalizePath('/index.html'), '/index.html');
+  assert.equal(normalizePath('/?trk=x'), '/?trk=x');
+  // A file saved before the fix keeps its older days under the clean key.
+  const out = merge(
+    { paths: { '/ap/page/table': { e: false, t: 'T', d: { '2026-11-01': 4, '2026-12-02': 9 } } } },
+    { 'ap/page/table': { e: false, t: 'T', d: { '2026-12-02': 10 } } },
+    '2026-11-28', '2026-12-03');
+  assert.deepEqual(Object.keys(out.paths), ['ap/page/table']);
+  assert.deepEqual(out.paths['ap/page/table'].d, { '2026-11-01': 4, '2026-12-02': 10 });
+});
