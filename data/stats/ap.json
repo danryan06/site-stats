@@ -1,0 +1,147 @@
+{
+ "code": "apcomparison",
+ "days_with_data": 2,
+ "first_day": "2025-10-29",
+ "last_day": "2026-12-03",
+ "paths": {
+  "/ap/page/compare": {
+   "d": {
+    "2026-12-02": 1,
+    "2026-12-03": 2
+   },
+   "e": false,
+   "t": "Compare APs | Enterprise AP Comparison Database"
+  },
+  "/ap/page/detail": {
+   "d": {
+    "2026-12-02": 3,
+    "2026-12-03": 11
+   },
+   "e": false,
+   "t": "AP Details | Enterprise AP Comparison Database"
+  },
+  "/ap/page/edit": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Edit AP Information | Enterprise AP Comparison Database"
+  },
+  "/ap/page/finder": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Feature Finder | Enterprise AP Comparison Database"
+  },
+  "/ap/page/table": {
+   "d": {
+    "2026-12-02": 3,
+    "2026-12-03": 6
+   },
+   "e": false,
+   "t": "Enterprise AP Comparison Database"
+  },
+  "ap/arista-c-430": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Arista C-430"
+  },
+  "ap/aruba-ap-565": {
+   "d": {
+    "2026-12-02": 1
+   },
+   "e": true,
+   "t": "Aruba AP-565"
+  },
+  "ap/aruba-ap-575": {
+   "d": {
+    "2026-12-03": 2
+   },
+   "e": true,
+   "t": "Aruba AP-575"
+  },
+  "ap/aruba-ap-615": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Aruba AP-615"
+  },
+  "ap/aruba-ap-635": {
+   "d": {
+    "2026-12-02": 1,
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Aruba AP-635"
+  },
+  "ap/aruba-ap-725": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Aruba AP-725"
+  },
+  "ap/aruba-ap-735": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Aruba AP-735"
+  },
+  "ap/aruba-ap-745": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Aruba AP-745"
+  },
+  "ap/cisco-cw9163e": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco CW9163E"
+  },
+  "ap/cisco-cw9176i": {
+   "d": {
+    "2026-12-02": 1
+   },
+   "e": true,
+   "t": "Cisco CW9176I"
+  },
+  "ap/cisco-meraki-cw9177i": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco Meraki CW9177I"
+  },
+  "ap/juniper-ap36": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Juniper AP36"
+  },
+  "ap/ruckus-r550": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Ruckus R550"
+  },
+  "ap/ruckus-t350se": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Ruckus T350se"
+  }
+ },
+ "site": "ap",
+ "updated": "2026-12-03T15:06:41.138Z"
+}

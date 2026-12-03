@@ -1,0 +1,17 @@
+{
+ "code": "antennacomparison",
+ "days_with_data": 1,
+ "first_day": "2025-10-29",
+ "last_day": "2026-12-03",
+ "paths": {
+  "/antenna/page/table": {
+   "d": {
+    "2026-12-02": 2
+   },
+   "e": false,
+   "t": "AntennaComparison — Wi-Fi Antenna Database"
+  }
+ },
+ "site": "antenna",
+ "updated": "2026-12-03T15:06:41.138Z"
+}

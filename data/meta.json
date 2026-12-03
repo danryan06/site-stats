@@ -1,0 +1,26 @@
+{
+ "sites": {
+  "antenna": {
+   "code": "antennacomparison",
+   "first_day": "2025-10-29",
+   "last_day": "2026-12-03",
+   "name": "Antenna Comparison",
+   "paths": 1
+  },
+  "ap": {
+   "code": "apcomparison",
+   "first_day": "2025-10-29",
+   "last_day": "2026-12-03",
+   "name": "AP Comparison",
+   "paths": 19
+  },
+  "switch": {
+   "code": "switchcomparison",
+   "first_day": "2025-10-29",
+   "last_day": "2026-12-03",
+   "name": "Switch Comparison",
+   "paths": 5
+  }
+ },
+ "updated": "2026-12-03T15:06:41.138Z"
+}
