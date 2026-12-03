@@ -1,0 +1,12 @@
+// Cloudflare Worker (static assets only, no code) serving the dashboard.
+// Deployed by Cloudflare's Git integration with `npx wrangler deploy`.
+// The dashboard reads ../data/, so the repo root is the asset directory;
+// .assetsignore keeps scripts, tests and config out of the deployment.
+{
+  "name": "site-stats",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}

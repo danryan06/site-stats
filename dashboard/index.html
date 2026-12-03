@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Site Stats</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap topin">
+    <div>
+      <h1>Site Stats</h1>
+      <p class="updated" id="updated">Loading…</p>
+    </div>
+    <div class="range" role="group" aria-label="Date range">
+      <button type="button" data-range="7">7 days</button>
+      <button type="button" data-range="30">30 days</button>
+      <button type="button" data-range="90">90 days</button>
+      <button type="button" data-range="all">All</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p id="status" class="status" hidden></p>
+
+  <section class="kpis" id="kpis" aria-label="Totals for the selected range"></section>
+
+  <section class="panel">
+    <div class="ph">
+      <h2>Daily page views</h2>
+      <button type="button" class="ghost" id="lineTableBtn" aria-expanded="false" aria-controls="lineTable">Show as table</button>
+    </div>
+    <div class="legend" id="lineLegend"></div>
+    <div class="chart" id="lineChart"></div>
+    <div class="tablewrap" id="lineTable" hidden></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Top devices</h2></div>
+    <p class="sub">Times a device was opened in the range, with the vendor split of all device opens.</p>
+    <div class="cols3" id="topDevices"></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Section usage</h2></div>
+    <p class="sub">Opens of each section. "Of device views" divides by every device opened on that site; "of eligible" divides only by opens of devices that have the section.</p>
+    <div class="cols3" id="sectionUsage"></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Never or rarely viewed</h2></div>
+    <div class="filters">
+      <label>Site <select id="rareSite"><option value="all">All sites</option></select></label>
+      <label>Show <select id="rareKind"><option value="devices">Devices</option><option value="sections">Sections</option><option value="pages">Pages</option></select></label>
+      <label>Views at most <select id="rareMax"><option value="0">0 (never)</option><option value="1">1</option><option value="3">3</option><option value="5">5</option><option value="10">10</option></select></label>
+      <label class="check" id="rareViewedWrap"><input type="checkbox" id="rareViewed" checked> Only on devices that were viewed</label>
+      <label class="grow">Search <input type="search" id="rareQ" placeholder="vendor, model or section"></label>
+    </div>
+    <div class="summary" id="rareSummary"></div>
+    <div class="tablewrap" id="rareList"></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h2>Unmatched paths</h2></div>
+    <p class="sub">Recorded by GoatCounter but not in the current catalog: renamed or removed models, slug bugs, unknown sections. Paths starting with "/" are raw URLs recorded before clean paths were introduced.</p>
+    <div class="tablewrap" id="unmatched"></div>
+  </section>
+
+  <footer class="foot">
+    <p>Counts are GoatCounter's: each path is counted once per visit, not per reload, and only for visitors who don't block GoatCounter. Days are in each GoatCounter site's time zone. Data comes from the daily "Collect stats" workflow; this page reads the saved JSON only.</p>
+  </footer>
+</main>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="dashboard.js"></script>
+</body>
+</html>

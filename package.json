@@ -1,0 +1,16 @@
+{
+  "name": "site-stats",
+  "private": true,
+  "description": "Private usage dashboard for apcomparison.com, antennacomparison.com and switchcomparison.com (GoatCounter)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "catalog": "node scripts/catalog.mjs sources",
+    "fetch": "node scripts/fetch.mjs",
+    "test": "node --test",
+    "dashboard": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "sample": "node scripts/sample-data.mjs"
+  }
+}

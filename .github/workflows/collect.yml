@@ -1,0 +1,76 @@
+name: Collect stats
+
+# Daily pull of GoatCounter stats for the three sites, plus a fresh catalog of
+# every device and section from the sites' public data files. Results are
+# committed as JSON under data/; the dashboard reads only those files.
+on:
+  schedule:
+    - cron: '23 4 * * *' # 04:23 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit data/ back to this repo; nothing else
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Public site repos: only the data files the catalog needs (no images).
+      - uses: actions/checkout@v4
+        with:
+          repository: danryan06/ap-comparison
+          path: sources/ap-comparison
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ap_data.json
+            /mounts.json
+      - uses: actions/checkout@v4
+        with:
+          repository: danryan06/antenna-comparison
+          path: sources/antenna-comparison
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /antenna_catalog.json
+      - uses: actions/checkout@v4
+        with:
+          repository: danryan06/switch-comparison
+          path: sources/switch-comparison
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /data/
+
+      - run: npm test
+
+      - name: Build catalog
+        run: node scripts/catalog.mjs sources
+
+      - name: Fetch GoatCounter stats
+        run: node scripts/fetch.mjs
+        env:
+          GOATCOUNTER_API_KEY: ${{ secrets.GOATCOUNTER_API_KEY }}
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update stats $(date -u +%Y-%m-%d)"
+            git push
+          fi
