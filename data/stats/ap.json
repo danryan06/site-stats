@@ -1,46 +1,22 @@
 {
  "code": "apcomparison",
- "days_with_data": 2,
+ "days_with_data": 3,
  "first_day": "2025-10-29",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "paths": {
-  "/ap/page/compare": {
+  "ap/alcatel-lucent-ap1301": {
    "d": {
-    "2026-12-02": 1,
     "2026-12-03": 2
    },
-   "e": false,
-   "t": "Compare APs | Enterprise AP Comparison Database"
+   "e": true,
+   "t": "Alcatel-Lucent AP1301"
   },
-  "/ap/page/detail": {
-   "d": {
-    "2026-12-02": 3,
-    "2026-12-03": 11
-   },
-   "e": false,
-   "t": "AP Details | Enterprise AP Comparison Database"
-  },
-  "/ap/page/edit": {
+  "ap/alcatel-lucent-ap1301h": {
    "d": {
     "2026-12-03": 1
    },
-   "e": false,
-   "t": "Edit AP Information | Enterprise AP Comparison Database"
-  },
-  "/ap/page/finder": {
-   "d": {
-    "2026-12-03": 1
-   },
-   "e": false,
-   "t": "Feature Finder | Enterprise AP Comparison Database"
-  },
-  "/ap/page/table": {
-   "d": {
-    "2026-12-02": 3,
-    "2026-12-03": 6
-   },
-   "e": false,
-   "t": "Enterprise AP Comparison Database"
+   "e": true,
+   "t": "Alcatel-Lucent AP1301H"
   },
   "ap/arista-c-430": {
    "d": {
@@ -48,6 +24,13 @@
    },
    "e": true,
    "t": "Arista C-430"
+  },
+  "ap/aruba-ap-534": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Aruba AP-534"
   },
   "ap/aruba-ap-565": {
    "d": {
@@ -73,14 +56,14 @@
   "ap/aruba-ap-635": {
    "d": {
     "2026-12-02": 1,
-    "2026-12-03": 1
+    "2026-12-03": 2
    },
    "e": true,
    "t": "Aruba AP-635"
   },
   "ap/aruba-ap-725": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 2
    },
    "e": true,
    "t": "Aruba AP-725"
@@ -94,10 +77,24 @@
   },
   "ap/aruba-ap-745": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 2
    },
    "e": true,
    "t": "Aruba AP-745"
+  },
+  "ap/cisco-9120axi": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco 9120AXI"
+  },
+  "ap/cisco-catalyst-9136i": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco Catalyst 9136I"
   },
   "ap/cisco-cw9163e": {
    "d": {
@@ -106,26 +103,110 @@
    "e": true,
    "t": "Cisco CW9163E"
   },
+  "ap/cisco-cw9174i": {
+   "d": {
+    "2026-12-03": 2
+   },
+   "e": true,
+   "t": "Cisco CW9174I"
+  },
+  "ap/cisco-cw9174i/in-the-box": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco CW9174I · In the Box"
+  },
+  "ap/cisco-cw9174i/mounts": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco CW9174I · Orderable Mounts"
+  },
   "ap/cisco-cw9176i": {
    "d": {
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
    },
    "e": true,
    "t": "Cisco CW9176I"
   },
-  "ap/cisco-meraki-cw9177i": {
+  "ap/cisco-meraki-cw9174e": {
    "d": {
     "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Cisco Meraki CW9174E"
+  },
+  "ap/cisco-meraki-cw9174i": {
+   "d": {
+    "2026-12-04": 1
+   },
+   "e": true,
+   "t": "Cisco Meraki CW9174I"
+  },
+  "ap/cisco-meraki-cw9177i": {
+   "d": {
+    "2026-12-03": 2
    },
    "e": true,
    "t": "Cisco Meraki CW9177I"
   },
   "ap/juniper-ap36": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 3,
+    "2026-12-04": 1
    },
    "e": true,
    "t": "Juniper AP36"
+  },
+  "ap/page/compare": {
+   "d": {
+    "2026-12-02": 1,
+    "2026-12-03": 11,
+    "2026-12-04": 1
+   },
+   "e": false,
+   "t": "Compare APs | Enterprise AP Comparison Database"
+  },
+  "ap/page/detail": {
+   "d": {
+    "2026-12-02": 3,
+    "2026-12-03": 22,
+    "2026-12-04": 3
+   },
+   "e": false,
+   "t": "AP Details | Enterprise AP Comparison Database"
+  },
+  "ap/page/edit": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Edit AP Information | Enterprise AP Comparison Database"
+  },
+  "ap/page/finder": {
+   "d": {
+    "2026-12-03": 5
+   },
+   "e": false,
+   "t": "Feature Finder | Enterprise AP Comparison Database"
+  },
+  "ap/page/submit": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Submit New AP | Enterprise AP Comparison Database"
+  },
+  "ap/page/table": {
+   "d": {
+    "2026-12-02": 3,
+    "2026-12-03": 26
+   },
+   "e": false,
+   "t": "Enterprise AP Comparison Database"
   },
   "ap/ruckus-r550": {
    "d": {
@@ -133,6 +214,13 @@
    },
    "e": true,
    "t": "Ruckus R550"
+  },
+  "ap/ruckus-r850": {
+   "d": {
+    "2026-12-04": 1
+   },
+   "e": true,
+   "t": "Ruckus R850"
   },
   "ap/ruckus-t350se": {
    "d": {
@@ -143,5 +231,5 @@
   }
  },
  "site": "ap",
- "updated": "2026-12-03T15:06:41.138Z"
+ "updated": "2026-12-04T13:54:41.222Z"
 }

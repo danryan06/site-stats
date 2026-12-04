@@ -1,17 +1,53 @@
 {
  "code": "antennacomparison",
- "days_with_data": 1,
+ "days_with_data": 2,
  "first_day": "2025-10-29",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "paths": {
-  "/antenna/page/table": {
+  "antenna/meraki-cw-ant-t-d2-d8": {
    "d": {
-    "2026-12-02": 2
+    "2026-12-03": 1
+   },
+   "e": true,
+   "t": "Meraki CW-ANT-T-D2-D8"
+  },
+  "antenna/page/compare": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Compare Antennas — AntennaComparison"
+  },
+  "antenna/page/detail": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Antenna Details — AntennaComparison"
+  },
+  "antenna/page/edit": {
+   "d": {
+    "2026-12-03": 1
+   },
+   "e": false,
+   "t": "Edit an antenna — AntennaComparison"
+  },
+  "antenna/page/finder": {
+   "d": {
+    "2026-12-03": 2
+   },
+   "e": false,
+   "t": "Feature Finder — AntennaComparison"
+  },
+  "antenna/page/table": {
+   "d": {
+    "2026-12-02": 2,
+    "2026-12-03": 3
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
   }
  },
  "site": "antenna",
- "updated": "2026-12-03T15:06:41.138Z"
+ "updated": "2026-12-04T13:54:41.222Z"
 }

@@ -1,8 +1,8 @@
 {
  "code": "switchcomparison",
- "days_with_data": 67,
+ "days_with_data": 68,
  "first_day": "2025-10-29",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "paths": {
   "/": {
    "d": {
@@ -72,7 +72,7 @@
     "2026-11-30": 16,
     "2026-12-01": 11,
     "2026-12-02": 12,
-    "2026-12-03": 1
+    "2026-12-03": 2
    },
    "e": false,
    "t": "Switch Comparison"
@@ -95,21 +95,23 @@
    "e": false,
    "t": "Switch Comparison"
   },
-  "/switch/page/accessories": {
+  "switch/page/accessories": {
    "d": {
     "2026-12-02": 1
    },
    "e": false,
    "t": "Accessories"
   },
-  "/switch/page/browse": {
+  "switch/page/browse": {
    "d": {
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 4,
+    "2026-12-04": 1
    },
    "e": false,
    "t": "Browse"
   }
  },
  "site": "switch",
- "updated": "2026-12-03T15:06:41.138Z"
+ "updated": "2026-12-04T13:54:41.222Z"
 }
