@@ -1,15 +1,18 @@
 {
  "code": "apcomparison",
- "days_with_data": 7,
+ "days_with_data": 11,
  "first_day": "2025-10-29",
- "last_day": "2026-12-08",
+ "last_day": "2026-12-12",
  "paths": {
   "ap/alcatel-lucent-ap1301": {
    "d": {
     "2026-12-03": 2,
     "2026-12-04": 3,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 2,
+    "2026-12-11": 1,
+    "2026-12-12": 1
    },
    "e": true,
    "t": "Alcatel-Lucent AP1301"
@@ -35,6 +38,27 @@
    "e": true,
    "t": "Alcatel-Lucent AP1321"
   },
+  "ap/alcatel-lucent-ap1351": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Alcatel-Lucent AP1351"
+  },
+  "ap/alcatel-lucent-ap1361": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Alcatel-Lucent AP1361"
+  },
+  "ap/alcatel-lucent-ap1501": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Alcatel-Lucent AP1501"
+  },
   "ap/alcatel-lucent-ap1511": {
    "d": {
     "2026-12-08": 1
@@ -49,12 +73,33 @@
    "e": true,
    "t": "Alcatel-Lucent AP1541"
   },
+  "ap/alcatel-lucent-ap1542": {
+   "d": {
+    "2026-12-11": 1
+   },
+   "e": true,
+   "t": "Alcatel-Lucent AP1542"
+  },
+  "ap/arista-c-230": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Arista C-230"
+  },
   "ap/arista-c-260": {
    "d": {
     "2026-12-08": 1
    },
    "e": true,
    "t": "Arista C-260"
+  },
+  "ap/arista-c-360": {
+   "d": {
+    "2026-12-11": 2
+   },
+   "e": true,
+   "t": "Arista C-360"
   },
   "ap/arista-c-430": {
    "d": {
@@ -66,7 +111,8 @@
   "ap/arista-c-460": {
    "d": {
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-11": 2
    },
    "e": true,
    "t": "Arista C-460"
@@ -78,6 +124,13 @@
    "e": true,
    "t": "Aruba AP-503H"
   },
+  "ap/aruba-ap-515": {
+   "d": {
+    "2026-12-10": 2
+   },
+   "e": true,
+   "t": "Aruba AP-515"
+  },
   "ap/aruba-ap-534": {
    "d": {
     "2026-12-03": 1
@@ -88,7 +141,8 @@
   "ap/aruba-ap-535": {
    "d": {
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-10": 2
    },
    "e": true,
    "t": "Aruba AP-535"
@@ -114,6 +168,13 @@
    "e": true,
    "t": "Aruba AP-567"
   },
+  "ap/aruba-ap-567ex": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Aruba AP-567EX"
+  },
   "ap/aruba-ap-575": {
    "d": {
     "2026-12-03": 2,
@@ -122,9 +183,24 @@
    "e": true,
    "t": "Aruba AP-575"
   },
+  "ap/aruba-ap-577ex": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Aruba AP-577EX"
+  },
+  "ap/aruba-ap-605h": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Aruba AP-605H"
+  },
   "ap/aruba-ap-615": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-08": 1
    },
    "e": true,
    "t": "Aruba AP-615"
@@ -133,10 +209,28 @@
    "d": {
     "2026-12-02": 1,
     "2026-12-03": 2,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 2,
+    "2026-12-09": 1,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "Aruba AP-635"
+  },
+  "ap/aruba-ap-654": {
+   "d": {
+    "2026-12-08": 1,
+    "2026-12-11": 1
+   },
+   "e": true,
+   "t": "Aruba AP-654"
+  },
+  "ap/aruba-ap-655": {
+   "d": {
+    "2026-12-10": 3
+   },
+   "e": true,
+   "t": "Aruba AP-655"
   },
   "ap/aruba-ap-674": {
    "d": {
@@ -155,21 +249,34 @@
   "ap/aruba-ap-725": {
    "d": {
     "2026-12-03": 2,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1,
+    "2026-12-11": 1
    },
    "e": true,
    "t": "Aruba AP-725"
   },
+  "ap/aruba-ap-725/mounts": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Aruba AP-725 · Orderable Mounts"
+  },
   "ap/aruba-ap-735": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 2
    },
    "e": true,
    "t": "Aruba AP-735"
   },
   "ap/aruba-ap-745": {
    "d": {
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-11": 1
    },
    "e": true,
    "t": "Aruba AP-745"
@@ -177,16 +284,27 @@
   "ap/aruba-ap-755": {
    "d": {
     "2026-12-05": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-10": 2,
+    "2026-12-11": 2
    },
    "e": true,
    "t": "Aruba AP-755"
+  },
+  "ap/aruba-ap-763": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Aruba AP-763"
   },
   "ap/aruba-ap-765": {
    "d": {
     "2026-12-06": 1,
     "2026-12-07": 2,
-    "2026-12-08": 1
+    "2026-12-08": 2,
+    "2026-12-10": 1,
+    "2026-12-11": 1
    },
    "e": true,
    "t": "Aruba AP-765"
@@ -219,6 +337,28 @@
    "e": true,
    "t": "Cambium X7-56X"
   },
+  "ap/cambium-xv2-2t0": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Cambium XV2-2T0"
+  },
+  "ap/cambium-xv2-2t0/mounts": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Cambium XV2-2T0 · Orderable Mounts"
+  },
+  "ap/cisco-9117axi": {
+   "d": {
+    "2026-12-08": 1,
+    "2026-12-12": 1
+   },
+   "e": true,
+   "t": "Cisco 9117AXI"
+  },
   "ap/cisco-9120axi": {
    "d": {
     "2026-12-03": 1
@@ -242,10 +382,19 @@
   },
   "ap/cisco-catalyst-9136i": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "Cisco Catalyst 9136I"
+  },
+  "ap/cisco-catalyst-9162i": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Cisco Catalyst 9162I"
   },
   "ap/cisco-cw9163e": {
    "d": {
@@ -254,11 +403,33 @@
    "e": true,
    "t": "Cisco CW9163E"
   },
+  "ap/cisco-cw9171i": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Cisco CW9171I"
+  },
+  "ap/cisco-cw9172i": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Cisco CW9172I"
+  },
+  "ap/cisco-cw9174e": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Cisco CW9174E"
+  },
   "ap/cisco-cw9174i": {
    "d": {
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "Cisco CW9174I"
@@ -315,24 +486,34 @@
   },
   "ap/cisco-cw9177i": {
    "d": {
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-09": 1
    },
    "e": true,
    "t": "Cisco CW9177I"
   },
   "ap/cisco-cw9177i/in-the-box": {
    "d": {
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-09": 1
    },
    "e": true,
    "t": "Cisco CW9177I · In the Box"
   },
   "ap/cisco-cw9177i/mounts": {
    "d": {
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-09": 1
    },
    "e": true,
    "t": "Cisco CW9177I · Orderable Mounts"
+  },
+  "ap/cisco-cw9178i": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Cisco CW9178I"
   },
   "ap/cisco-iw9165d": {
    "d": {
@@ -347,6 +528,13 @@
    },
    "e": true,
    "t": "Cisco IW9165E"
+  },
+  "ap/cisco-iw9167e-hz": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Cisco IW9167E-HZ"
   },
   "ap/cisco-iw9167i": {
    "d": {
@@ -364,7 +552,8 @@
   },
   "ap/cisco-meraki-cw9163e": {
    "d": {
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
    },
    "e": true,
    "t": "Cisco Meraki CW9163E"
@@ -383,11 +572,19 @@
    "e": true,
    "t": "Cisco Meraki CW9166D1"
   },
+  "ap/cisco-meraki-cw9172h": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Cisco Meraki CW9172H"
+  },
   "ap/cisco-meraki-cw9174e": {
    "d": {
     "2026-12-03": 1,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
    },
    "e": true,
    "t": "Cisco Meraki CW9174E"
@@ -395,7 +592,8 @@
   "ap/cisco-meraki-cw9174i": {
    "d": {
     "2026-12-04": 1,
-    "2026-12-08": 2
+    "2026-12-08": 2,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "Cisco Meraki CW9174I"
@@ -409,7 +607,8 @@
   },
   "ap/cisco-meraki-cw9176i": {
    "d": {
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "Cisco Meraki CW9176I"
@@ -488,7 +687,8 @@
   },
   "ap/extreme-ap3020": {
    "d": {
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-11": 1
    },
    "e": true,
    "t": "Extreme AP3020"
@@ -507,6 +707,14 @@
    "e": true,
    "t": "Extreme AP305CX"
   },
+  "ap/extreme-ap3060": {
+   "d": {
+    "2026-12-10": 1,
+    "2026-12-11": 1
+   },
+   "e": true,
+   "t": "Extreme AP3060"
+  },
   "ap/extreme-ap310i": {
    "d": {
     "2026-12-08": 1
@@ -521,6 +729,27 @@
    "e": true,
    "t": "Extreme AP360e"
   },
+  "ap/extreme-ap360i": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Extreme AP360i"
+  },
+  "ap/extreme-ap410c": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Extreme AP410C"
+  },
+  "ap/extreme-ap460c": {
+   "d": {
+    "2026-12-11": 1
+   },
+   "e": true,
+   "t": "Extreme AP460C"
+  },
   "ap/extreme-ap460s12c": {
    "d": {
     "2026-12-08": 1
@@ -528,12 +757,27 @@
    "e": true,
    "t": "Extreme AP460S12C"
   },
+  "ap/extreme-ap5022s6d": {
+   "d": {
+    "2026-12-10": 1,
+    "2026-12-11": 1
+   },
+   "e": true,
+   "t": "Extreme AP5022S6D"
+  },
   "ap/extreme-ap505i": {
    "d": {
     "2026-12-07": 1
    },
    "e": true,
    "t": "Extreme AP505i"
+  },
+  "ap/extreme-ap5060d": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Extreme AP5060D"
   },
   "ap/extreme-ap510c": {
    "d": {
@@ -548,6 +792,13 @@
    },
    "e": true,
    "t": "Extreme AP510e"
+  },
+  "ap/fortinet-fap-221k": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Fortinet FAP-221K"
   },
   "ap/fortinet-fap-231g": {
    "d": {
@@ -577,12 +828,34 @@
    "e": true,
    "t": "Fortinet FAP-241K"
   },
+  "ap/fortinet-fap-243k": {
+   "d": {
+    "2026-12-09": 1,
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Fortinet FAP-243K"
+  },
+  "ap/fortinet-fap-244k": {
+   "d": {
+    "2026-12-12": 1
+   },
+   "e": true,
+   "t": "Fortinet FAP-244K"
+  },
   "ap/fortinet-fap-431f": {
    "d": {
     "2026-12-07": 1
    },
    "e": true,
    "t": "Fortinet FAP-431F"
+  },
+  "ap/fortinet-fap-441k": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Fortinet FAP-441K"
   },
   "ap/fortinet-fap-443k": {
    "d": {
@@ -600,7 +873,8 @@
   },
   "ap/fortinet-fap-hd-444kw": {
    "d": {
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 1
    },
    "e": true,
    "t": "Fortinet FAP-HD-444KW"
@@ -619,6 +893,13 @@
    "e": true,
    "t": "Fortinet FAP-U432F"
   },
+  "ap/juniper-ap17": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Juniper AP17"
+  },
   "ap/juniper-ap33": {
    "d": {
     "2026-12-07": 1
@@ -629,10 +910,47 @@
   "ap/juniper-ap36": {
    "d": {
     "2026-12-03": 3,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-08": 1,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "Juniper AP36"
+  },
+  "ap/juniper-ap37": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "Juniper AP37"
+  },
+  "ap/juniper-ap43": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Juniper AP43"
+  },
+  "ap/juniper-ap43e": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "Juniper AP43E"
+  },
+  "ap/juniper-ap45e": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Juniper AP45E"
+  },
+  "ap/juniper-ap47e": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Juniper AP47E"
   },
   "ap/juniper-ap63e": {
    "d": {
@@ -646,17 +964,28 @@
     "2026-12-05": 1,
     "2026-12-06": 3,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 2,
+    "2026-12-09": 2,
+    "2026-12-10": 2
    },
    "e": true,
    "t": "Juniper AP66"
   },
   "ap/juniper-ap66d": {
    "d": {
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 2
    },
    "e": true,
    "t": "Juniper AP66D"
+  },
+  "ap/juniper-ap66d/mounts": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Juniper AP66D · Orderable Mounts"
   },
   "ap/page/compare": {
    "d": {
@@ -664,7 +993,11 @@
     "2026-12-03": 11,
     "2026-12-04": 5,
     "2026-12-06": 3,
-    "2026-12-07": 6
+    "2026-12-07": 6,
+    "2026-12-08": 1,
+    "2026-12-09": 4,
+    "2026-12-10": 3,
+    "2026-12-11": 2
    },
    "e": false,
    "t": "Compare APs | Enterprise AP Comparison Database"
@@ -677,7 +1010,11 @@
     "2026-12-05": 5,
     "2026-12-06": 9,
     "2026-12-07": 43,
-    "2026-12-08": 34
+    "2026-12-08": 57,
+    "2026-12-09": 27,
+    "2026-12-10": 41,
+    "2026-12-11": 18,
+    "2026-12-12": 5
    },
    "e": false,
    "t": "AP Details | Enterprise AP Comparison Database"
@@ -686,7 +1023,8 @@
    "d": {
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-10": 1
    },
    "e": false,
    "t": "Edit AP Information | Enterprise AP Comparison Database"
@@ -694,7 +1032,9 @@
   "ap/page/finder": {
    "d": {
     "2026-12-03": 5,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-09": 1,
+    "2026-12-11": 1
    },
    "e": false,
    "t": "Feature Finder | Enterprise AP Comparison Database"
@@ -715,10 +1055,21 @@
     "2026-12-05": 2,
     "2026-12-06": 7,
     "2026-12-07": 15,
-    "2026-12-08": 4
+    "2026-12-08": 5,
+    "2026-12-09": 16,
+    "2026-12-10": 12,
+    "2026-12-11": 7,
+    "2026-12-12": 1
    },
    "e": false,
    "t": "Enterprise AP Comparison Database"
+  },
+  "ap/ruckus-r370": {
+   "d": {
+    "2026-12-10": 2
+   },
+   "e": true,
+   "t": "Ruckus R370"
   },
   "ap/ruckus-r550": {
    "d": {
@@ -726,6 +1077,22 @@
    },
    "e": true,
    "t": "Ruckus R550"
+  },
+  "ap/ruckus-r750": {
+   "d": {
+    "2026-12-09": 1,
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Ruckus R750"
+  },
+  "ap/ruckus-r770": {
+   "d": {
+    "2026-12-09": 2,
+    "2026-12-10": 2
+   },
+   "e": true,
+   "t": "Ruckus R770"
   },
   "ap/ruckus-r850": {
    "d": {
@@ -740,6 +1107,13 @@
    },
    "e": true,
    "t": "Ruckus T350se"
+  },
+  "ap/ruckus-t750se": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Ruckus T750SE"
   },
   "ap/tp-link-omada-eap603-outdoor": {
    "d": {
@@ -797,12 +1171,26 @@
    "e": true,
    "t": "TP-Link Omada EAP625-Outdoor HD"
   },
+  "ap/tp-link-omada-eap650": {
+   "d": {
+    "2026-12-11": 1
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP650"
+  },
   "ap/tp-link-omada-eap650-d120-outdoor": {
    "d": {
     "2026-12-08": 1
    },
    "e": true,
    "t": "TP-Link Omada EAP650 D120-Outdoor"
+  },
+  "ap/tp-link-omada-eap650-desktop": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP650-Desktop"
   },
   "ap/tp-link-omada-eap650-outdoor": {
    "d": {
@@ -841,9 +1229,24 @@
    "e": true,
    "t": "TP-Link Omada EAP683 LR"
   },
+  "ap/tp-link-omada-eap683-ur": {
+   "d": {
+    "2026-12-12": 1
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP683 UR"
+  },
+  "ap/tp-link-omada-eap723": {
+   "d": {
+    "2026-12-10": 2
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP723"
+  },
   "ap/tp-link-omada-eap725-wall": {
    "d": {
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-10": 1
    },
    "e": true,
    "t": "TP-Link Omada EAP725-Wall"
@@ -855,12 +1258,34 @@
    "e": true,
    "t": "TP-Link Omada EAP727"
   },
+  "ap/tp-link-omada-eap772-outdoor": {
+   "d": {
+    "2026-12-08": 1,
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP772-Outdoor"
+  },
+  "ap/tp-link-omada-eap773": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP773"
+  },
   "ap/tp-link-omada-eap775-outdoor": {
    "d": {
     "2026-12-05": 1
    },
    "e": true,
    "t": "TP-Link Omada EAP775-Outdoor"
+  },
+  "ap/tp-link-omada-eap783": {
+   "d": {
+    "2026-12-08": 1
+   },
+   "e": true,
+   "t": "TP-Link Omada EAP783"
   },
   "ap/ubiquiti-e7-audience": {
    "d": {
@@ -878,7 +1303,8 @@
   },
   "ap/ubiquiti-u6-in-wall": {
    "d": {
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-11": 2
    },
    "e": true,
    "t": "Ubiquiti U6 In-Wall"
@@ -904,8 +1330,15 @@
    },
    "e": true,
    "t": "Ubiquiti U7 Industrial"
+  },
+  "ap/ubiquiti-u7-outdoor": {
+   "d": {
+    "2026-12-12": 1
+   },
+   "e": true,
+   "t": "Ubiquiti U7 Outdoor"
   }
  },
  "site": "ap",
- "updated": "2026-12-08T15:39:27.802Z"
+ "updated": "2026-12-12T19:46:58.403Z"
 }

@@ -1,9 +1,45 @@
 {
  "code": "antennacomparison",
- "days_with_data": 5,
+ "days_with_data": 7,
  "first_day": "2025-10-29",
- "last_day": "2026-12-08",
+ "last_day": "2026-12-12",
  "paths": {
+  "antenna/acceltex-hubbell-ats-02959": {
+   "d": {
+    "2026-12-09": 1,
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02959"
+  },
+  "antenna/acceltex-hubbell-ats-02959/drawing": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02959 · Mechanical drawing"
+  },
+  "antenna/acceltex-hubbell-ats-02959/patterns": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02959 · Radiation patterns"
+  },
+  "antenna/acceltex-hubbell-ats-02959/photos": {
+   "d": {
+    "2026-12-09": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02959 · Photos"
+  },
+  "antenna/acceltex-hubbell-ats-03955": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03955"
+  },
   "antenna/meraki-cw-ant-t-d2-d8": {
    "d": {
     "2026-12-03": 1
@@ -27,7 +63,8 @@
   },
   "antenna/page/compare": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-10": 1
    },
    "e": false,
    "t": "Compare Antennas — AntennaComparison"
@@ -35,14 +72,17 @@
   "antenna/page/detail": {
    "d": {
     "2026-12-03": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 3
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
   },
   "antenna/page/edit": {
    "d": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-10": 1
    },
    "e": false,
    "t": "Edit an antenna — AntennaComparison"
@@ -51,7 +91,9 @@
    "d": {
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-09": 3,
+    "2026-12-10": 3
    },
    "e": false,
    "t": "Feature Finder — AntennaComparison"
@@ -61,12 +103,28 @@
     "2026-12-02": 2,
     "2026-12-03": 3,
     "2026-12-07": 2,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1,
+    "2026-12-10": 8
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
+  },
+  "antenna/ventev-m6080080p1d63620": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Ventev M6080080P1D63620"
+  },
+  "antenna/ventev-m6080080p1d63620/patterns": {
+   "d": {
+    "2026-12-10": 1
+   },
+   "e": true,
+   "t": "Ventev M6080080P1D63620 · Radiation patterns"
   }
  },
  "site": "antenna",
- "updated": "2026-12-08T15:39:27.802Z"
+ "updated": "2026-12-12T19:46:58.403Z"
 }
