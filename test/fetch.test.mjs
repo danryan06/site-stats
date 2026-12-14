@@ -120,3 +120,40 @@ test('page views come back from GoatCounter as "/ap/page/..." and are stored wit
   assert.deepEqual(Object.keys(out.paths), ['ap/page/table']);
   assert.deepEqual(out.paths['ap/page/table'].d, { '2026-11-01': 4, '2026-12-02': 10 });
 });
+
+test('first /paths request sends no after parameter', async () => {
+  const dir = tmp();
+  const { impl, calls } = fakeFetch();
+  const get = makeClient({ key: KEY, fetchImpl: impl, log: () => {}, sleepImpl: noSleep });
+  await collect({ key: KEY, get, now: new Date('2026-12-02T10:30:00Z'), backfillDays: 3, log: () => {}, dataDir: dir });
+  const first = new URL(calls.find(c => c.url.includes('/api/v0/paths')).url);
+  assert.equal(first.searchParams.has('after'), false);
+});
+
+test('a passing 404 from /paths is retried', async () => {
+  const dir = tmp();
+  const { impl } = fakeFetch();
+  let failures = 2;
+  const flaky = async (url, opts) => (url.pathname.endsWith('/paths') && failures-- > 0
+    ? new Response('{"error":"not found"}', { status: 404 })
+    : impl(url, opts));
+  const waits = [];
+  const get = makeClient({ key: KEY, fetchImpl: flaky, log: () => {}, sleepImpl: async ms => { waits.push(ms); } });
+  await collect({ key: KEY, get, now: new Date('2026-12-02T10:30:00Z'), backfillDays: 3, log: () => {}, dataDir: dir });
+  assert.ok(waits.includes(15000) && waits.includes(30000), 'backed off before retrying');
+  assert.ok(fs.existsSync(path.join(dir, 'meta.json')));
+});
+
+test('if /paths keeps returning 404, paths are found through stats/hits', async () => {
+  const dir = tmp();
+  const { impl, calls } = fakeFetch();
+  const broken = async (url, opts) => (url.pathname.endsWith('/paths')
+    ? new Response('{"error":"not found"}', { status: 404 })
+    : impl(url, opts));
+  const get = makeClient({ key: KEY, fetchImpl: broken, log: () => {}, sleepImpl: noSleep });
+  await collect({ key: KEY, get, now: new Date('2026-12-02T10:30:00Z'), backfillDays: 10, log: () => {}, dataDir: dir });
+  const ap = JSON.parse(fs.readFileSync(path.join(dir, 'stats', 'ap.json'), 'utf8'));
+  assert.deepEqual(ap.paths['apcomparison/page/table'].d, { '2026-11-22': 5 });
+  const listing = calls.filter(c => c.url.includes('/stats/hits') && !c.url.includes('include_paths'));
+  assert.ok(listing.length >= 3, 'one listing call per site');
+});

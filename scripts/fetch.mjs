@@ -21,7 +21,16 @@ const PATH_BATCH = 100; // /stats/hits returns at most 100 paths per request
 const WINDOW_DAYS = 31;
 const DAY_MS = 86400000;
 
+const NOT_FOUND_RETRIES = 4; // waits 15s, 30s, 45s between attempts
+const NOT_FOUND_WAIT_S = 15;
+
 export class AuthError extends Error {}
+export class ApiError extends Error {
+  constructor(message, status) {
+    super(message);
+    this.status = status;
+  }
+}
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -61,7 +70,14 @@ export function makeClient({ key, fetchImpl = fetch, log = console.log, sleepImp
         await sleepImpl(2000 * attempt);
         continue;
       }
-      throw new Error(`${site.code}: ${endpoint} returned ${res.status}: ${message}`);
+      // goatcounter.com sometimes answers a valid API route with 404 "not
+      // found" for a while; every endpoint we call exists, so wait and retry.
+      if (res.status === 404 && attempt < NOT_FOUND_RETRIES) {
+        log(`  ${site.code}: ${endpoint} returned 404; retrying in ${NOT_FOUND_WAIT_S * attempt}s`);
+        await sleepImpl(NOT_FOUND_WAIT_S * attempt * 1000);
+        continue;
+      }
+      throw new ApiError(`${site.code}: ${endpoint} returned ${res.status}: ${message}`, res.status);
     }
   };
 }
@@ -71,13 +87,41 @@ const startOfDayUTC = date => new Date(Date.UTC(date.getUTCFullYear(), date.getU
 
 export async function listPaths(get, site) {
   const paths = [];
-  let after = 0;
+  let after = null;
   for (;;) {
-    const res = await get(site, 'paths', { limit: 200, after });
+    const params = { limit: 200 };
+    if (after !== null) params.after = after;
+    const res = await get(site, 'paths', params);
     paths.push(...(res.paths || []));
     if (!res.more || !res.paths || !res.paths.length) return paths;
     after = res.paths[res.paths.length - 1].id;
   }
+}
+
+// Fallback when /paths keeps failing: find every path with views in
+// [start, end) through /stats/hits itself, paging with exclude_paths.
+export async function listPathsFromHits(get, site, start, end) {
+  const found = new Map();
+  for (let from = start; from < end; from = new Date(from.getTime() + WINDOW_DAYS * DAY_MS)) {
+    const to = new Date(Math.min(end.getTime(), from.getTime() + WINDOW_DAYS * DAY_MS));
+    const seen = new Set();
+    for (let more = true; more;) {
+      const params = {
+        start: from.toISOString().replace('.000Z', 'Z'),
+        end: to.toISOString().replace('.000Z', 'Z'),
+        limit: PATH_BATCH
+      };
+      if (seen.size) params.exclude_paths = [...seen].join(',');
+      const res = await get(site, 'stats/hits', params);
+      const hits = (res.hits || []).filter(hit => !seen.has(hit.path_id));
+      for (const hit of hits) {
+        seen.add(hit.path_id);
+        if (!found.has(hit.path_id)) found.set(hit.path_id, { id: hit.path_id, path: hit.path, title: hit.title, event: hit.event });
+      }
+      more = !!res.more && hits.length > 0;
+    }
+  }
+  return [...found.values()];
 }
 
 // Daily counts for every path in [start, end), as { path: { e, t, d: { day: n } } }.
@@ -141,7 +185,14 @@ export async function collect({ key, now = new Date(), backfillDays = 400, refet
       : new Date(today.getTime() - backfillDays * DAY_MS);
     const end = new Date(Math.floor(now.getTime() / 3600000) * 3600000); // rounded to the hour, as the API asks
     log(`${site.code}: listing paths`);
-    const paths = await listPaths(get, site);
+    let paths;
+    try {
+      paths = await listPaths(get, site);
+    } catch (err) {
+      if (!(err instanceof ApiError) || err.status !== 404) throw err;
+      log(`  ${err.message}; listing paths through stats/hits instead`);
+      paths = await listPathsFromHits(get, site, start, end);
+    }
     log(`${site.code}: ${paths.length} paths; fetching ${day(start)} .. ${day(end)}`);
     const fresh = await fetchRange(get, site, paths, start, end);
     const merged = merge(stored, fresh, day(start), day(now));
