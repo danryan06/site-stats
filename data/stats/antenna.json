@@ -1,8 +1,8 @@
 {
  "code": "antennacomparison",
- "days_with_data": 7,
+ "days_with_data": 9,
  "first_day": "2025-10-29",
- "last_day": "2026-12-12",
+ "last_day": "2026-12-14",
  "paths": {
   "antenna/acceltex-hubbell-ats-02959": {
    "d": {
@@ -74,7 +74,8 @@
     "2026-12-03": 1,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 3
+    "2026-12-10": 3,
+    "2026-12-13": 1
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -93,7 +94,9 @@
     "2026-12-04": 1,
     "2026-12-07": 1,
     "2026-12-09": 3,
-    "2026-12-10": 3
+    "2026-12-10": 3,
+    "2026-12-13": 1,
+    "2026-12-14": 3
    },
    "e": false,
    "t": "Feature Finder — AntennaComparison"
@@ -105,10 +108,19 @@
     "2026-12-07": 2,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 8
+    "2026-12-10": 8,
+    "2026-12-13": 9,
+    "2026-12-14": 4
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
+  },
+  "antenna/te-connectivity-pdq244915-fnf": {
+   "d": {
+    "2026-12-13": 1
+   },
+   "e": true,
+   "t": "TE Connectivity PDQ244915-FNF"
   },
   "antenna/ventev-m6080080p1d63620": {
    "d": {
@@ -126,5 +138,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-12T19:46:58.403Z"
+ "updated": "2026-12-14T21:06:40.448Z"
 }
