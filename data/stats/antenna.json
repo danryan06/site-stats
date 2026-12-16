@@ -1,8 +1,8 @@
 {
  "code": "antennacomparison",
- "days_with_data": 9,
+ "days_with_data": 10,
  "first_day": "2025-10-29",
- "last_day": "2026-12-14",
+ "last_day": "2026-12-16",
  "paths": {
   "antenna/acceltex-hubbell-ats-02959": {
    "d": {
@@ -64,7 +64,8 @@
   "antenna/page/compare": {
    "d": {
     "2026-12-03": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-15": 1
    },
    "e": false,
    "t": "Compare Antennas — AntennaComparison"
@@ -83,7 +84,8 @@
   "antenna/page/edit": {
    "d": {
     "2026-12-03": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-14": 1
    },
    "e": false,
    "t": "Edit an antenna — AntennaComparison"
@@ -96,10 +98,18 @@
     "2026-12-09": 3,
     "2026-12-10": 3,
     "2026-12-13": 1,
-    "2026-12-14": 3
+    "2026-12-14": 3,
+    "2026-12-15": 2
    },
    "e": false,
    "t": "Feature Finder — AntennaComparison"
+  },
+  "antenna/page/submit": {
+   "d": {
+    "2026-12-14": 1
+   },
+   "e": false,
+   "t": "Submit a new antenna — AntennaComparison"
   },
   "antenna/page/table": {
    "d": {
@@ -110,7 +120,8 @@
     "2026-12-09": 1,
     "2026-12-10": 8,
     "2026-12-13": 9,
-    "2026-12-14": 4
+    "2026-12-14": 5,
+    "2026-12-15": 4
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
@@ -138,5 +149,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-14T21:06:40.448Z"
+ "updated": "2026-12-16T00:29:48.809Z"
 }

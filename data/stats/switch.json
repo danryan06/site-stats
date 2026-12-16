@@ -1,8 +1,8 @@
 {
  "code": "switchcomparison",
- "days_with_data": 78,
+ "days_with_data": 79,
  "first_day": "2025-10-29",
- "last_day": "2026-12-14",
+ "last_day": "2026-12-16",
  "paths": {
   "/": {
    "d": {
@@ -124,6 +124,13 @@
    "e": true,
    "t": "Arista CCS-720XPM-48TH-6SY"
   },
+  "switch/cisco-c9300-48p": {
+   "d": {
+    "2026-12-15": 1
+   },
+   "e": true,
+   "t": "Cisco C9300-48P"
+  },
   "switch/cisco-c9350-24y": {
    "d": {
     "2026-12-08": 1
@@ -141,7 +148,8 @@
   },
   "switch/juniper-ex3400-48p": {
    "d": {
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-15": 1
    },
    "e": true,
    "t": "Juniper EX3400-48P"
@@ -152,6 +160,13 @@
    },
    "e": true,
    "t": "Juniper EX4100-24MP"
+  },
+  "switch/juniper-ex4100-h-24mp": {
+   "d": {
+    "2026-12-15": 1
+   },
+   "e": true,
+   "t": "Juniper EX4100-H-24MP"
   },
   "switch/juniper-ex4400-48p": {
    "d": {
@@ -181,7 +196,8 @@
     "2026-12-11": 2,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 5
    },
    "e": false,
    "t": "Browse"
@@ -214,5 +230,5 @@
   }
  },
  "site": "switch",
- "updated": "2026-12-14T21:06:40.448Z"
+ "updated": "2026-12-16T00:29:48.809Z"
 }
