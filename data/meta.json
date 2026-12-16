@@ -5,22 +5,22 @@
    "first_day": "2025-10-29",
    "last_day": "2026-12-16",
    "name": "Antenna Comparison",
-   "paths": 17
+   "paths": 18
   },
   "ap": {
    "code": "apcomparison",
    "first_day": "2025-10-29",
    "last_day": "2026-12-16",
    "name": "AP Comparison",
-   "paths": 201
+   "paths": 210
   },
   "switch": {
    "code": "switchcomparison",
    "first_day": "2025-10-29",
    "last_day": "2026-12-16",
    "name": "Switch Comparison",
-   "paths": 19
+   "paths": 20
   }
  },
- "updated": "2026-12-16T00:29:48.809Z"
+ "updated": "2026-12-16T15:28:10.331Z"
 }

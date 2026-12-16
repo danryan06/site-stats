@@ -76,7 +76,8 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-10": 3,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-15": 1
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -146,8 +147,15 @@
    },
    "e": true,
    "t": "Ventev M6080080P1D63620 · Radiation patterns"
+  },
+  "antenna/ventev-m7060060mp1d43620": {
+   "d": {
+    "2026-12-15": 1
+   },
+   "e": true,
+   "t": "Ventev M7060060MP1D43620"
   }
  },
  "site": "antenna",
- "updated": "2026-12-16T00:29:48.809Z"
+ "updated": "2026-12-16T15:28:10.331Z"
 }
