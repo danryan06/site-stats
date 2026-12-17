@@ -1,13 +1,77 @@
 {
  "code": "antennacomparison",
- "days_with_data": 10,
+ "days_with_data": 11,
  "first_day": "2025-10-29",
- "last_day": "2026-12-16",
+ "last_day": "2026-12-17",
  "paths": {
+  "antenna/acceltex-hubbell-ats-01021": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-01021"
+  },
+  "antenna/acceltex-hubbell-ats-02671": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02671"
+  },
+  "antenna/acceltex-hubbell-ats-02691": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02691"
+  },
+  "antenna/acceltex-hubbell-ats-02692": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02692"
+  },
+  "antenna/acceltex-hubbell-ats-02693": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02693"
+  },
+  "antenna/acceltex-hubbell-ats-02694": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02694"
+  },
+  "antenna/acceltex-hubbell-ats-02695": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02695"
+  },
+  "antenna/acceltex-hubbell-ats-02753": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02753"
+  },
+  "antenna/acceltex-hubbell-ats-02754": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-02754"
+  },
   "antenna/acceltex-hubbell-ats-02959": {
    "d": {
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-16": 1
    },
    "e": true,
    "t": "AccelTex / Hubbell ATS-02959"
@@ -77,7 +141,8 @@
     "2026-12-09": 1,
     "2026-12-10": 3,
     "2026-12-13": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -122,7 +187,8 @@
     "2026-12-10": 8,
     "2026-12-13": 9,
     "2026-12-14": 5,
-    "2026-12-15": 4
+    "2026-12-15": 4,
+    "2026-12-16": 1
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
@@ -157,5 +223,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-16T15:28:10.331Z"
+ "updated": "2026-12-17T11:02:48.179Z"
 }

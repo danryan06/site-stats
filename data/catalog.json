@@ -9697,6 +9697,20 @@
    "vendor": "Cisco"
   },
   {
+   "model": "AIR-ANT2566P4W-DS",
+   "path": "antenna/cisco-air-ant2566p4w-ds",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Cisco"
+  },
+  {
+   "model": "AIR-ANT2588P4M-NS",
+   "path": "antenna/cisco-air-ant2588p4m-ns",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Cisco"
+  },
+  {
    "model": "AP-ANT-311",
    "path": "antenna/aruba-ap-ant-311",
    "sections": [
@@ -10697,6 +10711,27 @@
      "path": "antenna/extreme-ai0-dd05120-rpsma/patterns"
     }
    ],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-DD15020-RPSMA",
+   "path": "antenna/extreme-aio-dd15020-rpsma",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-DQ15021-RPSMA",
+   "path": "antenna/extreme-aio-dq15021-rpsma",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-HQ17020",
+   "path": "antenna/extreme-aio-hq17020",
+   "sections": [],
    "site": "antenna",
    "vendor": "Extreme"
   },
@@ -12687,6 +12722,223 @@
    "vendor": "Mobile Mark"
   },
   {
+   "model": "DOD5-2400/5500-3C3C-BLK",
+   "path": "antenna/mobile-mark-dod5-2400-5500-3c3c-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "DOD5-2400/5500-3C3C3C-BLK",
+   "path": "antenna/mobile-mark-dod5-2400-5500-3c3c3c-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "ECO12-5800-WHT",
+   "path": "antenna/mobile-mark-eco12-5800-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "ECO5-2400-WHT",
+   "path": "antenna/mobile-mark-eco5-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "ECO6-5500-WHT",
+   "path": "antenna/mobile-mark-eco6-5500-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "ECO9-5500-WHT",
+   "path": "antenna/mobile-mark-eco9-5500-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "MOD12-2400-WHT",
+   "path": "antenna/mobile-mark-mod12-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "MOD3-2400-WHT",
+   "path": "antenna/mobile-mark-mod3-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "MOD6-2400-WHT",
+   "path": "antenna/mobile-mark-mod6-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "MOD9-2400-WHT",
+   "path": "antenna/mobile-mark-mod9-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD12-2400-BLK",
+   "path": "antenna/mobile-mark-od12-2400-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD3-2400-BLK",
+   "path": "antenna/mobile-mark-od3-2400-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD3-2400MOD2-BLK",
+   "path": "antenna/mobile-mark-od3-2400mod2-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD5-2400/5500MOD2-BLK",
+   "path": "antenna/mobile-mark-od5-2400-5500mod2-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD6-2400-BLK",
+   "path": "antenna/mobile-mark-od6-2400-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD6-2400MOD2-BLK",
+   "path": "antenna/mobile-mark-od6-2400mod2-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD9-2400-BLK",
+   "path": "antenna/mobile-mark-od9-2400-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "OD9-2400MOD2-BLK",
+   "path": "antenna/mobile-mark-od9-2400mod2-blk",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "PND8-2400/5500-2-GRY",
+   "path": "antenna/mobile-mark-pnd8-2400-5500-2-gry",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "PND8-2400/5500-3-GRY",
+   "path": "antenna/mobile-mark-pnd8-2400-5500-3-gry",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "PS10-5500-120-GRY",
+   "path": "antenna/mobile-mark-ps10-5500-120-gry",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "PS11-5500-90-GRY",
+   "path": "antenna/mobile-mark-ps11-5500-90-gry",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "PS12-5500-60-GRY",
+   "path": "antenna/mobile-mark-ps12-5500-60-gry",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "PS14-5500-45-GRY",
+   "path": "antenna/mobile-mark-ps14-5500-45-gry",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "SCR-2400/5500-WHT",
+   "path": "antenna/mobile-mark-scr-2400-5500-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "SCR10-5250-WHT",
+   "path": "antenna/mobile-mark-scr10-5250-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "SCR12-2400-WHT",
+   "path": "antenna/mobile-mark-scr12-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "SCR12-5725-WHT",
+   "path": "antenna/mobile-mark-scr12-5725-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "SCR9-2400-WHT",
+   "path": "antenna/mobile-mark-scr9-2400-wht",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "XW-24I-OH7G",
+   "path": "antenna/mobile-mark-xw-24i-oh7g",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
+   "model": "XW-24I-OH7W",
+   "path": "antenna/mobile-mark-xw-24i-oh7w",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Mobile Mark"
+  },
+  {
    "model": "710106-2",
    "path": "antenna/pctel-710106-2",
    "sections": [
@@ -14175,6 +14427,174 @@
      "path": "antenna/te-connectivity-ye240015/photos"
     }
    ],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "ANT-W63-SPNF1",
+   "path": "antenna/te-connectivity-ant-w63-spnf1",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "OC24005-FNM",
+   "path": "antenna/te-connectivity-oc24005-fnm",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "OC24006-FNF",
+   "path": "antenna/te-connectivity-oc24006-fnf",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "OC24006-FNM",
+   "path": "antenna/te-connectivity-oc24006-fnm",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "OC51505-FNF",
+   "path": "antenna/te-connectivity-oc51505-fnf",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "OD24-7D5",
+   "path": "antenna/te-connectivity-od24-7d5",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "OD24M-5",
+   "path": "antenna/te-connectivity-od24m-5",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA24-49003",
+   "path": "antenna/te-connectivity-tra24-49003",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA24-49003P",
+   "path": "antenna/te-connectivity-tra24-49003p",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA24003",
+   "path": "antenna/te-connectivity-tra24003",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA24003NP",
+   "path": "antenna/te-connectivity-tra24003np",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA24003P",
+   "path": "antenna/te-connectivity-tra24003p",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA58003",
+   "path": "antenna/te-connectivity-tra58003",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRA58003P",
+   "path": "antenna/te-connectivity-tra58003p",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRAB24-49003",
+   "path": "antenna/te-connectivity-trab24-49003",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRAB24-49003P",
+   "path": "antenna/te-connectivity-trab24-49003p",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRAB24003",
+   "path": "antenna/te-connectivity-trab24003",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRAB24003NP",
+   "path": "antenna/te-connectivity-trab24003np",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRAB24003P",
+   "path": "antenna/te-connectivity-trab24003p",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "TRAB58003",
+   "path": "antenna/te-connectivity-trab58003",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "VLQ24593BN4N-300F",
+   "path": "antenna/te-connectivity-vlq24593bn4n-300f",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "VLQ24593BN4N-518B",
+   "path": "antenna/te-connectivity-vlq24593bn4n-518b",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "VLQ24593WN4N-518BA",
+   "path": "antenna/te-connectivity-vlq24593wn4n-518ba",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "TE Connectivity"
+  },
+  {
+   "model": "VMD24493RSM-366",
+   "path": "antenna/te-connectivity-vmd24493rsm-366",
+   "sections": [],
    "site": "antenna",
    "vendor": "TE Connectivity"
   },
@@ -19914,8 +20334,8 @@
   }
  },
  "sources": {
-  "antenna-comparison": "d12b1311b6d8f59f1cf6b94baaad0f1e3a502cd6",
-  "ap-comparison": "553509d67b0d39f147e157d4c3d2ea7ba64c6a03",
-  "switch-comparison": "b48d7afbaa71dacac7a6756f34e66070d2da3ea9"
+  "antenna-comparison": "a9e1a607911d41708fd927d45121141bb5656669",
+  "ap-comparison": "cde4471c5664f3adfd289f71149d95d23cd7810b",
+  "switch-comparison": "ae2048638c843e8a1fb064a7a1ac02c45fd603e7"
  }
 }

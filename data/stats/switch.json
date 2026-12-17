@@ -1,8 +1,8 @@
 {
  "code": "switchcomparison",
- "days_with_data": 80,
+ "days_with_data": 81,
  "first_day": "2025-10-29",
- "last_day": "2026-12-16",
+ "last_day": "2026-12-17",
  "paths": {
   "/": {
    "d": {
@@ -131,6 +131,20 @@
    "e": true,
    "t": "Arista CCS-720XPM-48TH-6SY"
   },
+  "switch/cisco-c9200-48t": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "Cisco C9200-48T"
+  },
+  "switch/cisco-c9200-48t/transceivers": {
+   "d": {
+    "2026-12-16": 1
+   },
+   "e": true,
+   "t": "Cisco C9200-48T · Transceiver/Optics"
+  },
   "switch/cisco-c9300-48p": {
    "d": {
     "2026-12-15": 1
@@ -152,6 +166,13 @@
    },
    "e": true,
    "t": "Cisco C9500-48Y4C"
+  },
+  "switch/extreme-networks-4120-24mw-4y": {
+   "d": {
+    "2026-12-17": 1
+   },
+   "e": true,
+   "t": "Extreme Networks 4120-24MW-4Y"
   },
   "switch/juniper-ex3400-48p": {
    "d": {
@@ -184,7 +205,8 @@
   },
   "switch/page/accessories": {
    "d": {
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-16": 2
    },
    "e": false,
    "t": "Accessories"
@@ -205,7 +227,8 @@
     "2026-12-13": 1,
     "2026-12-14": 2,
     "2026-12-15": 5,
-    "2026-12-16": 3
+    "2026-12-16": 11,
+    "2026-12-17": 1
    },
    "e": false,
    "t": "Browse"
@@ -225,7 +248,7 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-14": 1,
-    "2026-12-16": 1
+    "2026-12-16": 2
    },
    "e": false,
    "t": "Compare"
@@ -239,5 +262,5 @@
   }
  },
  "site": "switch",
- "updated": "2026-12-16T15:28:10.331Z"
+ "updated": "2026-12-17T11:02:48.179Z"
 }
