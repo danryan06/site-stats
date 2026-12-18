@@ -2938,6 +2938,18 @@
    "vendor": "Juniper"
   },
   {
+   "model": "AP66E",
+   "path": "ap/juniper-ap66e",
+   "sections": [
+    {
+     "name": "in-the-box",
+     "path": "ap/juniper-ap66e/in-the-box"
+    }
+   ],
+   "site": "ap",
+   "vendor": "Juniper"
+  },
+  {
    "model": "WRT54G",
    "path": "ap/linksys-wrt54g",
    "sections": [],
@@ -10691,24 +10703,24 @@
    "vendor": "Extreme"
   },
   {
-   "model": "AI0-DD75060-RPSMA",
-   "path": "antenna/extreme-ai0-dd75060-rpsma",
+   "model": "AIO-DD75060-RPSMA",
+   "path": "antenna/extreme-aio-dd75060-rpsma",
    "sections": [
     {
      "name": "patterns",
-     "path": "antenna/extreme-ai0-dd75060-rpsma/patterns"
+     "path": "antenna/extreme-aio-dd75060-rpsma/patterns"
     }
    ],
    "site": "antenna",
    "vendor": "Extreme"
   },
   {
-   "model": "AI0-DD05120-RPSMA",
-   "path": "antenna/extreme-ai0-dd05120-rpsma",
+   "model": "AIO-DD05120-RPSMA",
+   "path": "antenna/extreme-aio-dd05120-rpsma",
    "sections": [
     {
      "name": "patterns",
-     "path": "antenna/extreme-ai0-dd05120-rpsma/patterns"
+     "path": "antenna/extreme-aio-dd05120-rpsma/patterns"
     }
    ],
    "site": "antenna",
@@ -10731,6 +10743,90 @@
   {
    "model": "AIO-HQ17020",
    "path": "antenna/extreme-aio-hq17020",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TH06120",
+   "path": "antenna/extreme-ai-th06120",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TH08055",
+   "path": "antenna/extreme-ai-th08055",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TH14035",
+   "path": "antenna/extreme-ai-th14035",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TP05360",
+   "path": "antenna/extreme-ai-tp05360",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TQ06120",
+   "path": "antenna/extreme-ai-tq06120",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TQ08055",
+   "path": "antenna/extreme-ai-tq08055",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AI-TS06360",
+   "path": "antenna/extreme-ai-ts06360",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-HQ17020-N",
+   "path": "antenna/extreme-aio-hq17020-n",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-TQ06120-N",
+   "path": "antenna/extreme-aio-tq06120-n",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-TQ08055-N",
+   "path": "antenna/extreme-aio-tq08055-n",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-TQ14035-N",
+   "path": "antenna/extreme-aio-tq14035-n",
+   "sections": [],
+   "site": "antenna",
+   "vendor": "Extreme"
+  },
+  {
+   "model": "AIO-TS06360-N",
+   "path": "antenna/extreme-aio-ts06360-n",
    "sections": [],
    "site": "antenna",
    "vendor": "Extreme"
@@ -14635,6 +14731,18 @@
    "vendor": "Cisco"
   },
   {
+   "model": "C9200-24PB",
+   "path": "switch/cisco-c9200-24pb",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/cisco-c9200-24pb/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Cisco"
+  },
+  {
    "model": "C9200-48T",
    "path": "switch/cisco-c9200-48t",
    "sections": [
@@ -14665,6 +14773,18 @@
     {
      "name": "transceivers",
      "path": "switch/cisco-c9200-48pl/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Cisco"
+  },
+  {
+   "model": "C9200-48PB",
+   "path": "switch/cisco-c9200-48pb",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/cisco-c9200-48pb/transceivers"
     }
    ],
    "site": "switch",
@@ -15049,6 +15169,30 @@
     {
      "name": "transceivers",
      "path": "switch/cisco-c9300-48un/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Cisco"
+  },
+  {
+   "model": "C9300-24UB",
+   "path": "switch/cisco-c9300-24ub",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/cisco-c9300-24ub/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Cisco"
+  },
+  {
+   "model": "C9300-24UXB",
+   "path": "switch/cisco-c9300-24uxb",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/cisco-c9300-24uxb/transceivers"
     }
    ],
    "site": "switch",
@@ -18235,6 +18379,18 @@
    "vendor": "Ubiquiti"
   },
   {
+   "model": "USW-Pro-8-PoE",
+   "path": "switch/ubiquiti-usw-pro-8-poe",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-pro-8-poe/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
    "model": "USW-48-POE",
    "path": "switch/ubiquiti-usw-48-poe",
    "sections": [
@@ -18247,12 +18403,72 @@
    "vendor": "Ubiquiti"
   },
   {
+   "model": "USW-48",
+   "path": "switch/ubiquiti-usw-48",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-48/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
+   "model": "USW-24-POE",
+   "path": "switch/ubiquiti-usw-24-poe",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-24-poe/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
+   "model": "USW-16-POE",
+   "path": "switch/ubiquiti-usw-16-poe",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-16-poe/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
    "model": "USW-Industrial",
    "path": "switch/ubiquiti-usw-industrial",
    "sections": [
     {
      "name": "transceivers",
      "path": "switch/ubiquiti-usw-industrial/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
+   "model": "USW-Industrial-DIN-8",
+   "path": "switch/ubiquiti-usw-industrial-din-8",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-industrial-din-8/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
+   "model": "USW-Industrial-DIN-8-PoE",
+   "path": "switch/ubiquiti-usw-industrial-din-8-poe",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-industrial-din-8-poe/transceivers"
     }
    ],
    "site": "switch",
@@ -18295,12 +18511,36 @@
    "vendor": "Ubiquiti"
   },
   {
+   "model": "USW-Flex-2.5G-8",
+   "path": "switch/ubiquiti-usw-flex-2-5g-8",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-flex-2-5g-8/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
    "model": "USW-Flex-2.5G-8-PoE",
    "path": "switch/ubiquiti-usw-flex-2-5g-8-poe",
    "sections": [
     {
      "name": "transceivers",
      "path": "switch/ubiquiti-usw-flex-2-5g-8-poe/transceivers"
+    }
+   ],
+   "site": "switch",
+   "vendor": "Ubiquiti"
+  },
+  {
+   "model": "USW-Flex-XG",
+   "path": "switch/ubiquiti-usw-flex-xg",
+   "sections": [
+    {
+     "name": "transceivers",
+     "path": "switch/ubiquiti-usw-flex-xg/transceivers"
     }
    ],
    "site": "switch",
@@ -20334,8 +20574,8 @@
   }
  },
  "sources": {
-  "antenna-comparison": "a9e1a607911d41708fd927d45121141bb5656669",
-  "ap-comparison": "cde4471c5664f3adfd289f71149d95d23cd7810b",
-  "switch-comparison": "ae2048638c843e8a1fb064a7a1ac02c45fd603e7"
+  "antenna-comparison": "ea61588c91975e7be3277d907e8bb67f62c49930",
+  "ap-comparison": "096d07b2a98c1714dfb6adde90cadc041f285e2e",
+  "switch-comparison": "c74432685cccc2e48c75cab8d801967c00121d29"
  }
 }

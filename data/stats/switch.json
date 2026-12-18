@@ -1,8 +1,8 @@
 {
  "code": "switchcomparison",
- "days_with_data": 81,
+ "days_with_data": 82,
  "first_day": "2025-10-29",
- "last_day": "2026-12-17",
+ "last_day": "2026-12-18",
  "paths": {
   "/": {
    "d": {
@@ -174,6 +174,20 @@
    "e": true,
    "t": "Extreme Networks 4120-24MW-4Y"
   },
+  "switch/juniper-ex3400-24p": {
+   "d": {
+    "2026-12-18": 1
+   },
+   "e": true,
+   "t": "Juniper EX3400-24P"
+  },
+  "switch/juniper-ex3400-24t": {
+   "d": {
+    "2026-12-18": 1
+   },
+   "e": true,
+   "t": "Juniper EX3400-24T"
+  },
   "switch/juniper-ex3400-48p": {
    "d": {
     "2026-12-07": 1,
@@ -181,6 +195,13 @@
    },
    "e": true,
    "t": "Juniper EX3400-48P"
+  },
+  "switch/juniper-ex4000-12p": {
+   "d": {
+    "2026-12-18": 1
+   },
+   "e": true,
+   "t": "Juniper EX4000-12P"
   },
   "switch/juniper-ex4100-24mp": {
    "d": {
@@ -203,10 +224,19 @@
    "e": true,
    "t": "Juniper EX4400-48P"
   },
+  "switch/juniper-ex5200-24mp": {
+   "d": {
+    "2026-12-18": 1
+   },
+   "e": true,
+   "t": "Juniper EX5200-24MP"
+  },
   "switch/page/accessories": {
    "d": {
     "2026-12-02": 1,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1,
+    "2026-12-18": 1
    },
    "e": false,
    "t": "Accessories"
@@ -228,14 +258,16 @@
     "2026-12-14": 2,
     "2026-12-15": 5,
     "2026-12-16": 11,
-    "2026-12-17": 1
+    "2026-12-17": 2,
+    "2026-12-18": 1
    },
    "e": false,
    "t": "Browse"
   },
   "switch/page/closet-sizer": {
    "d": {
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-18": 1
    },
    "e": false,
    "t": "Size a closet"
@@ -248,7 +280,9 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-14": 1,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1,
+    "2026-12-18": 1
    },
    "e": false,
    "t": "Compare"
@@ -262,5 +296,5 @@
   }
  },
  "site": "switch",
- "updated": "2026-12-17T11:02:48.179Z"
+ "updated": "2026-12-18T10:38:12.919Z"
 }
