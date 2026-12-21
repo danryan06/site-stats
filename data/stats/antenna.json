@@ -2,7 +2,7 @@
  "code": "antennacomparison",
  "days_with_data": 13,
  "first_day": "2025-10-29",
- "last_day": "2026-12-20",
+ "last_day": "2026-12-21",
  "paths": {
   "antenna/acceltex-hubbell-ats-01021": {
    "d": {
@@ -225,5 +225,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-20T10:14:08.927Z"
+ "updated": "2026-12-21T11:57:43.483Z"
 }
