@@ -1,8 +1,8 @@
 {
  "code": "antennacomparison",
- "days_with_data": 13,
+ "days_with_data": 15,
  "first_day": "2025-10-29",
- "last_day": "2026-12-21",
+ "last_day": "2026-12-22",
  "paths": {
   "antenna/acceltex-hubbell-ats-01021": {
    "d": {
@@ -71,7 +71,8 @@
    "d": {
     "2026-12-09": 1,
     "2026-12-10": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-22": 1
    },
    "e": true,
    "t": "AccelTex / Hubbell ATS-02959"
@@ -97,12 +98,41 @@
    "e": true,
    "t": "AccelTex / Hubbell ATS-02959 · Photos"
   },
+  "antenna/acceltex-hubbell-ats-03288": {
+   "d": {
+    "2026-12-21": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03288"
+  },
+  "antenna/acceltex-hubbell-ats-03674": {
+   "d": {
+    "2026-12-22": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03674"
+  },
+  "antenna/acceltex-hubbell-ats-03676": {
+   "d": {
+    "2026-12-22": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03676"
+  },
   "antenna/acceltex-hubbell-ats-03955": {
    "d": {
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-21": 1
    },
    "e": true,
    "t": "AccelTex / Hubbell ATS-03955"
+  },
+  "antenna/acceltex-hubbell-ats-03955/photos": {
+   "d": {
+    "2026-12-21": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03955 · Photos"
   },
   "antenna/meraki-cw-ant-t-d2-d8": {
    "d": {
@@ -142,7 +172,9 @@
     "2026-12-10": 3,
     "2026-12-13": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 1
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -166,7 +198,9 @@
     "2026-12-13": 1,
     "2026-12-14": 3,
     "2026-12-15": 2,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-21": 1,
+    "2026-12-22": 2
    },
    "e": false,
    "t": "Feature Finder — AntennaComparison"
@@ -186,11 +220,12 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-10": 8,
-    "2026-12-13": 9,
+    "2026-12-13": 1,
     "2026-12-14": 5,
     "2026-12-15": 4,
     "2026-12-16": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-21": 1
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
@@ -225,5 +260,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-21T11:57:43.483Z"
+ "updated": "2026-12-22T11:45:13.377Z"
 }
