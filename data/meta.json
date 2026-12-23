@@ -3,24 +3,24 @@
   "antenna": {
    "code": "antennacomparison",
    "first_day": "2025-10-29",
-   "last_day": "2026-12-22",
+   "last_day": "2026-12-23",
    "name": "Antenna Comparison",
    "paths": 31
   },
   "ap": {
    "code": "apcomparison",
    "first_day": "2025-10-29",
-   "last_day": "2026-12-22",
+   "last_day": "2026-12-23",
    "name": "AP Comparison",
-   "paths": 298
+   "paths": 321
   },
   "switch": {
    "code": "switchcomparison",
    "first_day": "2025-10-29",
-   "last_day": "2026-12-22",
+   "last_day": "2026-12-23",
    "name": "Switch Comparison",
    "paths": 31
   }
  },
- "updated": "2026-12-22T11:45:13.377Z"
+ "updated": "2026-12-23T11:37:24.226Z"
 }
