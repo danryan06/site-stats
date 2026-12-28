@@ -1,8 +1,8 @@
 {
  "code": "antennacomparison",
- "days_with_data": 18,
+ "days_with_data": 19,
  "first_day": "2025-10-29",
- "last_day": "2026-12-27",
+ "last_day": "2026-12-28",
  "paths": {
   "antenna/acceltex-hubbell-ats-01021": {
    "d": {
@@ -98,6 +98,55 @@
    "e": true,
    "t": "AccelTex / Hubbell ATS-02959 · Photos"
   },
+  "antenna/acceltex-hubbell-ats-03021": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03021"
+  },
+  "antenna/acceltex-hubbell-ats-03022": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03022"
+  },
+  "antenna/acceltex-hubbell-ats-03113": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03113"
+  },
+  "antenna/acceltex-hubbell-ats-03113/photos": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03113 · Photos"
+  },
+  "antenna/acceltex-hubbell-ats-03117": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03117"
+  },
+  "antenna/acceltex-hubbell-ats-03118": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03118"
+  },
+  "antenna/acceltex-hubbell-ats-03119": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "AccelTex / Hubbell ATS-03119"
+  },
   "antenna/acceltex-hubbell-ats-03288": {
    "d": {
     "2026-12-21": 1
@@ -133,6 +182,55 @@
    },
    "e": true,
    "t": "AccelTex / Hubbell ATS-03955 · Photos"
+  },
+  "antenna/aruba-ant-2x2-2005": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba ANT-2x2-2005"
+  },
+  "antenna/aruba-ant-2x2-5314": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba ANT-2x2-5314"
+  },
+  "antenna/aruba-ant-4x4-5314": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba ANT-4x4-5314"
+  },
+  "antenna/aruba-ap-ant-313": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba AP-ANT-313"
+  },
+  "antenna/aruba-ap-ant-325": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba AP-ANT-325"
+  },
+  "antenna/aruba-ap-ant-328": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba AP-ANT-328"
+  },
+  "antenna/aruba-ap-ant-345": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Aruba AP-ANT-345"
   },
   "antenna/meraki-cw-ant-t-d2-d8": {
    "d": {
@@ -174,7 +272,8 @@
     "2026-12-15": 1,
     "2026-12-16": 1,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-28": 1
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -230,7 +329,8 @@
     "2026-12-22": 1,
     "2026-12-23": 4,
     "2026-12-24": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-28": 1
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
@@ -241,6 +341,41 @@
    },
    "e": true,
    "t": "TE Connectivity PDQ244915-FNF"
+  },
+  "antenna/ventev-m6012013d1d103620": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M6012013D1D103620"
+  },
+  "antenna/ventev-m6060060d1d83602e": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M6060060D1D83602E"
+  },
+  "antenna/ventev-m6060060d3d63620": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M6060060D3D63620"
+  },
+  "antenna/ventev-m6060060mp1d43620": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M6060060MP1D43620"
+  },
+  "antenna/ventev-m6060060o1d43620e": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M6060060O1D43620E"
   },
   "antenna/ventev-m6080080p1d63620": {
    "d": {
@@ -262,8 +397,29 @@
    },
    "e": true,
    "t": "Ventev M7060060MP1D43620"
+  },
+  "antenna/ventev-m7060060p1d43607mt": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M7060060P1D43607MT"
+  },
+  "antenna/ventev-m7060060p1d43607tb": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev M7060060P1D43607TB"
+  },
+  "antenna/ventev-t24150y13602": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Ventev T24150Y13602"
   }
  },
  "site": "antenna",
- "updated": "2026-12-27T11:14:52.684Z"
+ "updated": "2026-12-28T13:20:12.928Z"
 }
