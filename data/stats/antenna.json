@@ -2,7 +2,7 @@
  "code": "antennacomparison",
  "days_with_data": 19,
  "first_day": "2025-10-29",
- "last_day": "2026-12-28",
+ "last_day": "2026-12-29",
  "paths": {
   "antenna/acceltex-hubbell-ats-01021": {
    "d": {
@@ -232,6 +232,20 @@
    "e": true,
    "t": "Aruba AP-ANT-345"
   },
+  "antenna/cisco-air-ant2524v4c-r": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Cisco AIR-ANT2524V4C-R"
+  },
+  "antenna/cisco-air-ant2524v4c-rs": {
+   "d": {
+    "2026-12-28": 1
+   },
+   "e": true,
+   "t": "Cisco AIR-ANT2524V4C-RS"
+  },
   "antenna/meraki-cw-ant-t-d2-d8": {
    "d": {
     "2026-12-03": 1
@@ -273,7 +287,7 @@
     "2026-12-16": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-28": 1
+    "2026-12-28": 2
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -330,7 +344,7 @@
     "2026-12-23": 4,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-28": 1
+    "2026-12-28": 3
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
@@ -421,5 +435,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-28T13:20:12.928Z"
+ "updated": "2026-12-29T12:45:02.268Z"
 }
