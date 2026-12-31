@@ -1,8 +1,8 @@
 {
  "code": "switchcomparison",
- "days_with_data": 93,
+ "days_with_data": 94,
  "first_day": "2025-10-29",
- "last_day": "2026-12-30",
+ "last_day": "2026-12-31",
  "paths": {
   "/": {
    "d": {
@@ -103,6 +103,13 @@
    "e": true,
    "t": "Arista CCS-710HXP-20TNH-4S"
   },
+  "switch/arista-ccs-710xp-28tnh-2s": {
+   "d": {
+    "2026-12-30": 1
+   },
+   "e": true,
+   "t": "Arista CCS-710XP-28TNH-2S"
+  },
   "switch/arista-ccs-720xp-48txh-2c-s": {
    "d": {
     "2026-12-14": 1
@@ -146,12 +153,26 @@
    "e": true,
    "t": "Cisco C9200-48T · Transceiver/Optics"
   },
+  "switch/cisco-c9200l-48pl-4x": {
+   "d": {
+    "2026-12-30": 1
+   },
+   "e": true,
+   "t": "Cisco C9200L-48PL-4X"
+  },
   "switch/cisco-c9300-24h": {
    "d": {
     "2026-12-18": 1
    },
    "e": true,
    "t": "Cisco C9300-24H"
+  },
+  "switch/cisco-c9300-24p": {
+   "d": {
+    "2026-12-30": 1
+   },
+   "e": true,
+   "t": "Cisco C9300-24P"
   },
   "switch/cisco-c9300-48p": {
    "d": {
@@ -166,6 +187,13 @@
    },
    "e": true,
    "t": "Cisco C9300X-24HX"
+  },
+  "switch/cisco-c9300x-24y": {
+   "d": {
+    "2026-12-30": 1
+   },
+   "e": true,
+   "t": "Cisco C9300X-24Y"
   },
   "switch/cisco-c9350-24y": {
    "d": {
@@ -202,6 +230,13 @@
    },
    "e": true,
    "t": "Extreme Networks 4120-24MW-4Y"
+  },
+  "switch/extreme-networks-5320-16p-4xe": {
+   "d": {
+    "2026-12-30": 1
+   },
+   "e": true,
+   "t": "Extreme Networks 5320-16P-4XE"
   },
   "switch/hpe-aruba-s6x58a": {
    "d": {
@@ -314,7 +349,8 @@
     "2026-12-26": 2,
     "2026-12-28": 3,
     "2026-12-29": 3,
-    "2026-12-30": 1
+    "2026-12-30": 6,
+    "2026-12-31": 1
    },
    "e": false,
    "t": "Browse"
@@ -343,7 +379,8 @@
     "2026-12-21": 1,
     "2026-12-23": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-30": 1
    },
    "e": false,
    "t": "Compare"
@@ -364,5 +401,5 @@
   }
  },
  "site": "switch",
- "updated": "2026-12-30T11:58:30.152Z"
+ "updated": "2026-12-31T12:27:45.971Z"
 }

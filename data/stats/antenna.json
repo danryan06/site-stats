@@ -1,8 +1,8 @@
 {
  "code": "antennacomparison",
- "days_with_data": 19,
+ "days_with_data": 20,
  "first_day": "2025-10-29",
- "last_day": "2026-12-30",
+ "last_day": "2026-12-31",
  "paths": {
   "antenna/acceltex-hubbell-ats-01021": {
    "d": {
@@ -287,7 +287,8 @@
     "2026-12-16": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-30": 1
    },
    "e": false,
    "t": "Antenna Details — AntennaComparison"
@@ -344,7 +345,8 @@
     "2026-12-23": 4,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-28": 3
+    "2026-12-28": 3,
+    "2026-12-30": 1
    },
    "e": false,
    "t": "AntennaComparison — Wi-Fi Antenna Database"
@@ -376,6 +378,13 @@
    },
    "e": true,
    "t": "Ventev M6060060D3D63620"
+  },
+  "antenna/ventev-m6060060d4d3620fp": {
+   "d": {
+    "2026-12-30": 1
+   },
+   "e": true,
+   "t": "Ventev M6060060D4D3620FP"
   },
   "antenna/ventev-m6060060mp1d43620": {
    "d": {
@@ -435,5 +444,5 @@
   }
  },
  "site": "antenna",
- "updated": "2026-12-30T11:58:30.152Z"
+ "updated": "2026-12-31T12:27:45.971Z"
 }
