@@ -1,8 +1,8 @@
 {
  "code": "switchcomparison",
- "days_with_data": 94,
+ "days_with_data": 95,
  "first_day": "2025-10-29",
- "last_day": "2026-12-31",
+ "last_day": "2027-01-01",
  "paths": {
   "/": {
    "d": {
@@ -238,6 +238,13 @@
    "e": true,
    "t": "Extreme Networks 5320-16P-4XE"
   },
+  "switch/extreme-networks-5520-24x": {
+   "d": {
+    "2026-12-31": 1
+   },
+   "e": true,
+   "t": "Extreme Networks 5520-24X"
+  },
   "switch/hpe-aruba-s6x58a": {
    "d": {
     "2026-12-21": 1
@@ -350,7 +357,8 @@
     "2026-12-28": 3,
     "2026-12-29": 3,
     "2026-12-30": 6,
-    "2026-12-31": 1
+    "2026-12-31": 3,
+    "2027-01-01": 2
    },
    "e": false,
    "t": "Browse"
@@ -401,5 +409,5 @@
   }
  },
  "site": "switch",
- "updated": "2026-12-31T12:27:45.971Z"
+ "updated": "2027-01-01T12:56:01.185Z"
 }
